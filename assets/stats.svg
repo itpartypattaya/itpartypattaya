@@ -12,10 +12,10 @@
 <text class="v" x="84" y="244">16</text>
 <text class="l" x="84" y="267">Repositories</text>
 <rect x="334" y="206" width="254" height="72" rx="12" fill="#141a4a" fill-opacity="0.75" stroke="#2b3570"/>
-<text class="v" x="354" y="244">134</text>
+<text class="v" x="354" y="244">136</text>
 <text class="l" x="354" y="267">Stars</text>
 <rect x="64" y="290" width="254" height="72" rx="12" fill="#141a4a" fill-opacity="0.75" stroke="#2b3570"/>
-<text class="v" x="84" y="328">246</text>
+<text class="v" x="84" y="328">250</text>
 <text class="l" x="84" y="351">Releases</text>
 <rect x="334" y="290" width="254" height="72" rx="12" fill="#141a4a" fill-opacity="0.75" stroke="#2b3570"/>
 <text class="v" x="354" y="328">14 / 14</text>
@@ -26,13 +26,13 @@
 <circle cx="714" cy="70" r="6" fill="#2b3570"/>
 <text class="h" x="742" y="75">languages · bytes in 16 repositories</text>
 <g clip-path="url(#barclip)">
-<rect class="seg" x="664.000000" y="100" width="472.361565043" height="12" fill="#3572A5"/>
-<rect class="seg" x="1136.361565" y="100" width="14.800831921" height="12" fill="#e34c26"/>
-<rect class="seg" x="1151.162397" y="100" width="10.654805328" height="12" fill="#3178c6"/>
-<rect class="seg" x="1161.817202" y="100" width="8.592384483" height="12" fill="#f1e05a"/>
-<rect class="seg" x="1170.409587" y="100" width="2.892374697" height="12" fill="#8a63d2"/>
-<rect class="seg" x="1173.301961" y="100" width="2.575554485" height="12" fill="#89e051"/>
-<rect class="seg" x="1175.877516" y="100" width="0.122484043" height="12" fill="#7d86c2"/>
+<rect class="seg" x="664.000000" y="100" width="472.502811908" height="12" fill="#3572A5"/>
+<rect class="seg" x="1136.502812" y="100" width="14.748090911" height="12" fill="#e34c26"/>
+<rect class="seg" x="1151.250903" y="100" width="10.616838192" height="12" fill="#3178c6"/>
+<rect class="seg" x="1161.867741" y="100" width="8.561766539" height="12" fill="#f1e05a"/>
+<rect class="seg" x="1170.429508" y="100" width="2.882068063" height="12" fill="#8a63d2"/>
+<rect class="seg" x="1173.311576" y="100" width="2.566376802" height="12" fill="#89e051"/>
+<rect class="seg" x="1175.877952" y="100" width="0.122047586" height="12" fill="#7d86c2"/>
 </g>
 <circle cx="670" cy="148" r="6" fill="#3572A5"/>
 <text class="m" x="686" y="154">Python</text>
