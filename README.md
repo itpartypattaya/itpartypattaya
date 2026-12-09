@@ -22,7 +22,7 @@ I am a digital marketer, not a software engineer. I run a Russian-speaking IT co
 
 ## Hermes Agent skills and plugins
 
-[Hermes Agent](https://github.com/NousResearch/hermes-agent) by Nous Research is the agent I use every day. Four of the plugins below are listed in the official Hermes Plugin Catalog.
+[Hermes Agent](https://github.com/NousResearch/hermes-agent) by Nous Research is the agent I use every day. Five of the plugins below are listed in the official Hermes Plugin Catalog.
 
 ### holographic · memory provider
 
@@ -81,6 +81,20 @@ Field notes for Hermes: pitfalls recorded with their root cause, plus a registry
 <a href="https://github.com/itpartypattaya/hermes-field-notes"><img src="assets/badges/repository-9e885d.svg" alt="hermes-field-notes on GitHub"></a> <a href="https://github.com/itpartypattaya/hermes-field-notes/releases/latest"><img src="assets/badges/latest-release-18b8cb.svg" alt="Latest release"></a> <a href="https://hermes-agent.nousresearch.com/docs/plugins/hermes-field-notes"><img src="assets/badges/listed-in-hermes-plugin-catalog-60bcc5.svg" alt="Listed in the Hermes Plugin Catalog"></a> <a href="https://github.com/itpartypattaya/hermes-field-notes/stargazers"><img src="https://img.shields.io/github/stars/itpartypattaya/hermes-field-notes?style=for-the-badge&logo=github&label=Stars&color=F5A623&labelColor=141A4A" alt="GitHub stars"></a>
 
 Install: `hermes skills install itpartypattaya/hermes-field-notes/skills/hermes-field-notes`
+
+### hermes-recruiter
+
+<a href="https://github.com/itpartypattaya/hermes-recruiter"><img src="assets/hermes-recruiter.jpg" width="100%" alt="hermes-recruiter: hh.ru for your agent, it reads and drafts, you approve what leaves"></a>
+
+A recruiter's toolkit built around hh.ru, the largest job board in Russia. The agent reads vacancies, responses and resumes, lays two candidates side by side with every quote checked against the resume, makes a client-ready resume in your agency's brand and drafts the messages.
+
+**Why it exists.** A recruiter spends most of the day reading responses and retyping the same messages. An agent can take the reading and the paperwork, but not the decision. The first versions scored candidates against a criteria card; on three real vacancies the score kept the applicants the recruiter invited but filtered out at most 14% of those they rejected, so scoring was removed in 0.1.3. The README says so plainly.
+
+**What it is.** A Hermes plugin and an MCP server for Claude Code, Codex and other clients, from one Python package on PyPI. Anything a candidate or an employer would see, whether a message, a stage change or a vacancy, leaves only after you approve that exact action. In Hermes the tools can be limited to one chat or forum topic, and outside a direct message they only read. It also maps the market for a role on hh.ru and «Работа России» and checks a resume's employers in the Russian company register with your own key. 820 tests.
+
+<a href="https://github.com/itpartypattaya/hermes-recruiter"><img src="assets/badges/repository-9e885d.svg" alt="hermes-recruiter on GitHub"></a> <a href="https://github.com/itpartypattaya/hermes-recruiter/releases/latest"><img src="assets/badges/latest-release-18b8cb.svg" alt="Latest release"></a> <a href="https://hermes-agent.nousresearch.com/docs/plugins/hermes-recruiter"><img src="assets/badges/listed-in-hermes-plugin-catalog-60bcc5.svg" alt="Listed in the Hermes Plugin Catalog"></a> <a href="https://github.com/itpartypattaya/hermes-recruiter/stargazers"><img src="https://img.shields.io/github/stars/itpartypattaya/hermes-recruiter?style=for-the-badge&logo=github&label=Stars&color=F5A623&labelColor=141A4A" alt="GitHub stars"></a>
+
+Install: `hermes plugins install itpartypattaya/hermes-recruiter --enable`, or as an MCP server `uvx hermes-recruiter mcp`. hh.ru needs your own app registered at dev.hh.ru.
 
 ### hermes-dashboard
 
