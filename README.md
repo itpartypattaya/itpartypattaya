@@ -88,7 +88,7 @@ Install: `hermes skills install itpartypattaya/hermes-field-notes/skills/hermes-
 
 A recruiter's toolkit built around hh.ru, the largest job board in Russia. The agent reads vacancies, responses and resumes, lays two candidates side by side with every quote checked against the resume, makes a client-ready resume in your agency's brand and drafts the messages.
 
-**Why it exists.** A recruiter spends most of the day reading responses and retyping the same messages. An agent can take the reading and the paperwork, but not the decision. The first versions scored candidates against a criteria card; on three real vacancies the score kept the applicants the recruiter invited but filtered out at most 14% of those they rejected, so scoring was removed in 0.1.3. The README says so plainly.
+**Why it exists.** A recruiter spends most of the day reading responses and retyping the same messages. An agent can take the reading and the paperwork, but not the decision.
 
 **What it is.** A Hermes plugin and an MCP server for Claude Code, Codex and other clients, from one Python package on PyPI. Anything a candidate or an employer would see, whether a message, a stage change or a vacancy, leaves only after you approve that exact action. In Hermes the tools can be limited to one chat or forum topic, and outside a direct message they only read. It also maps the market for a role on hh.ru and «Работа России» and checks a resume's employers in the Russian company register with your own key. 820 tests.
 
