@@ -7,7 +7,7 @@
 <rect y="395" width="1264" height="5" fill="url(#bar)"/>
 <text class="k" x="64" y="78">GITHUB · PUBLIC NUMBERS</text>
 <text class="n" x="64" y="136">itpartypattaya</text>
-<text class="s" x="64" y="174">On GitHub since 2026 · 12 followers</text>
+<text class="s" x="64" y="174">On GitHub since 2026 · 13 followers</text>
 <rect x="64" y="206" width="254" height="72" rx="12" fill="#141a4a" fill-opacity="0.75" stroke="#2b3570"/>
 <text class="v" x="84" y="244">18</text>
 <text class="l" x="84" y="267">Repositories</text>
@@ -15,7 +15,7 @@
 <text class="v" x="354" y="244">151</text>
 <text class="l" x="354" y="267">Stars</text>
 <rect x="64" y="290" width="254" height="72" rx="12" fill="#141a4a" fill-opacity="0.75" stroke="#2b3570"/>
-<text class="v" x="84" y="328">272</text>
+<text class="v" x="84" y="328">291</text>
 <text class="l" x="84" y="351">Releases</text>
 <rect x="334" y="290" width="254" height="72" rx="12" fill="#141a4a" fill-opacity="0.75" stroke="#2b3570"/>
 <text class="v" x="354" y="328">15 / 15</text>
@@ -26,32 +26,32 @@
 <circle cx="714" cy="70" r="6" fill="#2b3570"/>
 <text class="h" x="742" y="75">languages · bytes in 18 repositories</text>
 <g clip-path="url(#barclip)">
-<rect class="seg" x="664.000000" y="100" width="476.440597722" height="12" fill="#3572A5"/>
-<rect class="seg" x="1140.440598" y="100" width="13.277737552" height="12" fill="#e34c26"/>
-<rect class="seg" x="1153.718335" y="100" width="9.558361960" height="12" fill="#3178c6"/>
-<rect class="seg" x="1163.276697" y="100" width="7.708176589" height="12" fill="#f1e05a"/>
-<rect class="seg" x="1170.984874" y="100" width="2.594731995" height="12" fill="#8a63d2"/>
-<rect class="seg" x="1173.579606" y="100" width="2.310514482" height="12" fill="#89e051"/>
-<rect class="seg" x="1175.890120" y="100" width="0.109879700" height="12" fill="#7d86c2"/>
+<rect class="seg" x="664.000000" y="100" width="478.472230512" height="12" fill="#3572A5"/>
+<rect class="seg" x="1142.472231" y="100" width="12.519134053" height="12" fill="#e34c26"/>
+<rect class="seg" x="1154.991365" y="100" width="9.012259373" height="12" fill="#3178c6"/>
+<rect class="seg" x="1164.003624" y="100" width="7.267781551" height="12" fill="#f1e05a"/>
+<rect class="seg" x="1171.271405" y="100" width="2.446485898" height="12" fill="#8a63d2"/>
+<rect class="seg" x="1173.717891" y="100" width="2.178506724" height="12" fill="#89e051"/>
+<rect class="seg" x="1175.896398" y="100" width="0.103601889" height="12" fill="#7d86c2"/>
 </g>
 <circle cx="670" cy="148" r="6" fill="#3572A5"/>
 <text class="m" x="686" y="154">Python</text>
-<text class="p" x="908" y="154" text-anchor="end">93.1%</text>
+<text class="p" x="908" y="154" text-anchor="end">93.5%</text>
 <circle cx="670" cy="188" r="6" fill="#e34c26"/>
 <text class="m" x="686" y="194">HTML</text>
-<text class="p" x="908" y="194" text-anchor="end">2.6%</text>
+<text class="p" x="908" y="194" text-anchor="end">2.4%</text>
 <circle cx="670" cy="228" r="6" fill="#3178c6"/>
 <text class="m" x="686" y="234">TypeScript</text>
-<text class="p" x="908" y="234" text-anchor="end">1.9%</text>
+<text class="p" x="908" y="234" text-anchor="end">1.8%</text>
 <circle cx="670" cy="268" r="6" fill="#f1e05a"/>
 <text class="m" x="686" y="274">JavaScript</text>
-<text class="p" x="908" y="274" text-anchor="end">1.5%</text>
+<text class="p" x="908" y="274" text-anchor="end">1.4%</text>
 <circle cx="938" cy="148" r="6" fill="#8a63d2"/>
 <text class="m" x="954" y="154">CSS</text>
 <text class="p" x="1176" y="154" text-anchor="end">0.5%</text>
 <circle cx="938" cy="188" r="6" fill="#89e051"/>
 <text class="m" x="954" y="194">Shell</text>
-<text class="p" x="1176" y="194" text-anchor="end">0.5%</text>
+<text class="p" x="1176" y="194" text-anchor="end">0.4%</text>
 <circle cx="938" cy="228" r="6" fill="#7d86c2"/>
 <text class="m" x="954" y="234">Other</text>
 <text class="p" x="1176" y="234" text-anchor="end">&lt;0.1%</text>
