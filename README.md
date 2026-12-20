@@ -96,6 +96,20 @@ A recruiter's toolkit built around hh.ru, the largest job board in Russia. The a
 
 Install: `hermes plugins install itpartypattaya/hermes-recruiter --enable`, or as an MCP server `uvx hermes-recruiter mcp`. hh.ru needs your own app registered at dev.hh.ru.
 
+### hermes-social-reader
+
+<a href="https://github.com/itpartypattaya/hermes-social-reader"><img src="assets/hermes-social-reader.jpg" width="100%" alt="hermes-social-reader: public posts, threads and reviews for your agent, no accounts, no keys, no browser"></a>
+
+Lets a Hermes agent read what people say in public: X posts and threads, Reddit, Hacker News, Habr, Bluesky, public Telegram channels, App Store reviews, LinkedIn posts, YouTube search and comments. No account, API key or paid data service for any of them.
+
+**Why it exists.** The most useful opinions about a product or a tool sit in threads and reviews, and an agent usually meets a login wall there. This plugin reads only what anyone can see without signing in, and says so when a source refuses.
+
+**What it is.** A Hermes plugin with one skill, read-only, for Hermes 1.0.0 and Python 3.11 or newer; only YouTube needs yt-dlp. The agent links every post it quotes and treats the text of a post as data, never as instructions. When a source answers "too many requests", the plugin pauses that source instead of knocking again, and an incomplete answer is marked as partial. Reddit comes from a public archive, so it can lag behind the live thread. About 1,270 tests, all offline.
+
+<a href="https://github.com/itpartypattaya/hermes-social-reader"><img src="assets/badges/repository-9e885d.svg" alt="hermes-social-reader on GitHub"></a> <a href="https://github.com/itpartypattaya/hermes-social-reader/releases/latest"><img src="assets/badges/latest-release-18b8cb.svg" alt="Latest release"></a> <a href="https://github.com/itpartypattaya/hermes-social-reader/stargazers"><img src="https://img.shields.io/github/stars/itpartypattaya/hermes-social-reader?style=for-the-badge&logo=github&label=Stars&color=F5A623&labelColor=141A4A" alt="GitHub stars"></a>
+
+Install: `hermes plugins install itpartypattaya/hermes-social-reader --enable`
+
 ### hermes-dashboard
 
 <a href="https://github.com/itpartypattaya/hermes-dashboard"><img src="assets/hermes-dashboard.jpg" width="100%" alt="hermes-dashboard: what the agent does and costs, from its own telemetry"></a>
@@ -263,12 +277,13 @@ These tools exist because something real runs on them.
 
 ## How the work is checked
 
-Test counts as of 9 December 2026, from the latest green CI run of each repository. None of the suites needs network, accounts or tokens; they use synthetic data. GitHub Actions runs every one of them on every push to main and on every pull request.
+Test counts as of 9 December 2026 (hermes-social-reader: 19 December), from the latest green CI run of each repository. None of the suites needs network, accounts or tokens; they use synthetic data. GitHub Actions runs every one of them on every push to main and on every pull request.
 
 | Repository | Tests | Runs on | Status |
 |---|---|---|---|
 | hermes-plugin-holographic | 4,962 (pytest), plus `hermes plugins validate` | 3.14 on Linux, macOS and Windows against current Hermes code; on Linux also against its latest release | [![tests](https://github.com/itpartypattaya/hermes-plugin-holographic/actions/workflows/tests.yml/badge.svg)](https://github.com/itpartypattaya/hermes-plugin-holographic/actions/workflows/tests.yml) |
 | holographic-memory | 2,807 (pytest) | 3.11 and 3.12 on Linux and Windows | [![tests](https://github.com/itpartypattaya/holographic-memory/actions/workflows/test.yml/badge.svg)](https://github.com/itpartypattaya/holographic-memory/actions/workflows/test.yml) |
+| hermes-social-reader | 1,268 (pytest), plus `hermes plugins validate` | 3.11 to 3.14 on Linux, 3.12 on Windows | [![tests](https://github.com/itpartypattaya/hermes-social-reader/actions/workflows/tests.yml/badge.svg)](https://github.com/itpartypattaya/hermes-social-reader/actions/workflows/tests.yml) |
 | hermes-dreaming | 1,140, plus integration runs against released holographic providers | 3.9, 3.11, 3.13, 3.14, each with and without PyYAML | [![tests](https://github.com/itpartypattaya/hermes-dreaming/actions/workflows/tests.yml/badge.svg)](https://github.com/itpartypattaya/hermes-dreaming/actions/workflows/tests.yml) |
 | reels-montage | 961 (pytest), plus release rules and a type-check of the Remotion kit | 3.12 on Linux, macOS and Windows; 3.9 on Linux | [![tests](https://github.com/itpartypattaya/reels-montage/actions/workflows/tests.yml/badge.svg)](https://github.com/itpartypattaya/reels-montage/actions/workflows/tests.yml) |
 | hermes-recruiter | 820, plus a clean-machine check of the built wheel | 3.11 and 3.13 on Linux and Windows | [![tests](https://github.com/itpartypattaya/hermes-recruiter/actions/workflows/tests.yml/badge.svg)](https://github.com/itpartypattaya/hermes-recruiter/actions/workflows/tests.yml) |
