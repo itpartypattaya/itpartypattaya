@@ -7,15 +7,15 @@
 <rect y="395" width="1264" height="5" fill="url(#bar)"/>
 <text class="k" x="64" y="78">GITHUB · PUBLIC NUMBERS</text>
 <text class="n" x="64" y="136">itpartypattaya</text>
-<text class="s" x="64" y="174">On GitHub since 2026 · 13 followers</text>
+<text class="s" x="64" y="174">On GitHub since 2026 · 14 followers</text>
 <rect x="64" y="206" width="254" height="72" rx="12" fill="#141a4a" fill-opacity="0.75" stroke="#2b3570"/>
 <text class="v" x="84" y="244">19</text>
 <text class="l" x="84" y="267">Repositories</text>
 <rect x="334" y="206" width="254" height="72" rx="12" fill="#141a4a" fill-opacity="0.75" stroke="#2b3570"/>
-<text class="v" x="354" y="244">165</text>
+<text class="v" x="354" y="244">167</text>
 <text class="l" x="354" y="267">Stars</text>
 <rect x="64" y="290" width="254" height="72" rx="12" fill="#141a4a" fill-opacity="0.75" stroke="#2b3570"/>
-<text class="v" x="84" y="328">336</text>
+<text class="v" x="84" y="328">337</text>
 <text class="l" x="84" y="351">Releases</text>
 <rect x="334" y="290" width="254" height="72" rx="12" fill="#141a4a" fill-opacity="0.75" stroke="#2b3570"/>
 <text class="v" x="354" y="328">16 / 16</text>
@@ -26,13 +26,13 @@
 <circle cx="714" cy="70" r="6" fill="#2b3570"/>
 <text class="h" x="742" y="75">languages · bytes in 19 repositories</text>
 <g clip-path="url(#barclip)">
-<rect class="seg" x="664.000000" y="100" width="481.259285713" height="12" fill="#3572A5"/>
-<rect class="seg" x="1145.259286" y="100" width="11.691812908" height="12" fill="#e34c26"/>
-<rect class="seg" x="1156.951099" y="100" width="8.200044585" height="12" fill="#3178c6"/>
-<rect class="seg" x="1165.151143" y="100" width="6.572578323" height="12" fill="#f1e05a"/>
-<rect class="seg" x="1171.723722" y="100" width="2.212466083" height="12" fill="#8a63d2"/>
-<rect class="seg" x="1173.936188" y="100" width="1.970120589" height="12" fill="#89e051"/>
-<rect class="seg" x="1175.906308" y="100" width="0.093691800" height="12" fill="#7d86c2"/>
+<rect class="seg" x="664.000000" y="100" width="481.399571793" height="12" fill="#3572A5"/>
+<rect class="seg" x="1145.399572" y="100" width="11.638457004" height="12" fill="#e34c26"/>
+<rect class="seg" x="1157.038029" y="100" width="8.162623460" height="12" fill="#3178c6"/>
+<rect class="seg" x="1165.200652" y="100" width="6.542584185" height="12" fill="#f1e05a"/>
+<rect class="seg" x="1171.743236" y="100" width="2.202369434" height="12" fill="#8a63d2"/>
+<rect class="seg" x="1173.945606" y="100" width="1.961129890" height="12" fill="#89e051"/>
+<rect class="seg" x="1175.906736" y="100" width="0.093264235" height="12" fill="#7d86c2"/>
 </g>
 <circle cx="670" cy="148" r="6" fill="#3572A5"/>
 <text class="m" x="686" y="154">Python</text>
