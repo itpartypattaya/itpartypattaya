@@ -20,6 +20,27 @@ I am a digital marketer, not a software engineer. I run a Russian-speaking IT co
 
 <a href="https://github.com/itpartypattaya?tab=repositories"><img src="assets/stats.svg" width="100%" alt="GitHub stats of itpartypattaya: repositories, stars, releases, green CI and languages, rebuilt daily from the public GitHub API"></a>
 
+## Video editing
+
+### reels-montage · IT Reelsmaker
+
+<a href="https://github.com/itpartypattaya/reels-montage"><img src="assets/reels-montage.jpg" width="100%" alt="IT Reelsmaker: a raw talking-head take in, a finished vertical video out"></a>
+
+Claude Code plugins that turn a raw talking-head take from a phone into a finished 1080×1920 video for Reels, Shorts or TikTok: pauses and retakes cut by audio, a virtual camera, word-timed subtitles, on-brand graphics in Remotion, face-aware layout and mastering.
+
+**45,000+ installs and 10,000+ accounts active in the last 28 days** in the Claude plugin directory (directory statistics, December 2026).
+
+**Why it exists.** People who film themselves regularly spend more time editing than recording: experts, recruiters, small brands, SMM specialists. The plugin was built on real videos, so its loudness thresholds, margins and text zones come from practice. Brands are stored as separate profiles, so it is not tied to one company.
+
+**What it is.** A plugin marketplace, `itparty`, with two plugins. `it-reelsmaker` edits locally with ffmpeg, Python, Node.js and Remotion. `it-reelsmaker-online` is an optional add-on for stock footage, CC-licensed memes and paid AI video for B-roll, each used only after you approve the plan. A privacy note lists what data leaves the computer. `it-reelsmaker` passed Anthropic's review and has been in the Claude plugin directory since 2 October 2026.
+
+<a href="https://github.com/itpartypattaya/reels-montage"><img src="assets/badges/repository-9e885d.svg" alt="reels-montage on GitHub"></a> <a href="https://claude.ai/customize/plugins/id/c1ae3d1a-cbd2-4ee3-be95-a87be163ba1f%40anthropic-plugin-directory"><img src="assets/badges/listed-in-claude-plugin-directory-09ef36.svg" alt="Listed in the Claude plugin directory"></a> <a href="https://github.com/itpartypattaya/reels-montage/stargazers"><img src="https://img.shields.io/github/stars/itpartypattaya/reels-montage?style=for-the-badge&logo=github&label=Stars&color=F5A623&labelColor=141A4A" alt="GitHub stars"></a>
+
+```
+claude plugin marketplace add https://github.com/itpartypattaya/reels-montage.git
+claude plugin install it-reelsmaker@itparty
+```
+
 ## Hermes Agent skills and plugins
 
 [Hermes Agent](https://github.com/NousResearch/hermes-agent) by Nous Research is the agent I use every day. Five of the plugins below are listed in the official Hermes Plugin Catalog.
@@ -167,25 +188,6 @@ A nightly, read-only review of agent memory for Claude Code, Codex CLI and Antig
 ```
 uv tool install git+https://github.com/itpartypattaya/agent-dreaming
 dreamem install claude-code
-```
-
-### reels-montage · IT Reelsmaker
-
-<a href="https://github.com/itpartypattaya/reels-montage"><img src="assets/reels-montage.jpg" width="100%" alt="IT Reelsmaker: a raw talking-head take in, a finished vertical video out"></a>
-
-Claude Code plugins that turn a raw talking-head take from a phone into a finished 1080×1920 video for Reels, Shorts or TikTok: pauses and retakes cut by audio, a virtual camera, word-timed subtitles, on-brand graphics in Remotion, face-aware layout and mastering.
-
-**45,000+ installs and 10,000+ accounts active in the last 28 days** in the Claude plugin directory (directory statistics, December 2026).
-
-**Why it exists.** People who film themselves regularly spend more time editing than recording: experts, recruiters, small brands, SMM specialists. The plugin was built on real videos, so its loudness thresholds, margins and text zones come from practice. Brands are stored as separate profiles, so it is not tied to one company.
-
-**What it is.** A plugin marketplace, `itparty`, with two plugins. `it-reelsmaker` edits locally with ffmpeg, Python, Node.js and Remotion. `it-reelsmaker-online` is an optional add-on for stock footage, CC-licensed memes and paid AI video for B-roll, each used only after you approve the plan. A privacy note lists what data leaves the computer. `it-reelsmaker` passed Anthropic's review and has been in the Claude plugin directory since 2 October 2026.
-
-<a href="https://github.com/itpartypattaya/reels-montage"><img src="assets/badges/repository-9e885d.svg" alt="reels-montage on GitHub"></a> <a href="https://claude.ai/customize/plugins/id/c1ae3d1a-cbd2-4ee3-be95-a87be163ba1f%40anthropic-plugin-directory"><img src="assets/badges/listed-in-claude-plugin-directory-09ef36.svg" alt="Listed in the Claude plugin directory"></a> <a href="https://github.com/itpartypattaya/reels-montage/stargazers"><img src="https://img.shields.io/github/stars/itpartypattaya/reels-montage?style=for-the-badge&logo=github&label=Stars&color=F5A623&labelColor=141A4A" alt="GitHub stars"></a>
-
-```
-claude plugin marketplace add https://github.com/itpartypattaya/reels-montage.git
-claude plugin install it-reelsmaker@itparty
 ```
 
 ### truedev-codex-workflow
