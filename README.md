@@ -18,8 +18,6 @@ I am a digital marketer, not a software engineer. I run a Russian-speaking IT co
 
 <img src="assets/badges/ovh-vps-4-vcpu-8-gb-44f40a.svg" alt="OVH VPS · 4 vCPU · 8 GB"> <img src="assets/badges/asus-expertbook-b1500-cc6157.svg" alt="ASUS ExpertBook B1500"> <img src="assets/badges/intel-core-i5-1135g7-380b20.svg" alt="Intel Core i5-1135G7"> <img src="assets/badges/nvidia-mx330-d2eeb9.svg" alt="NVIDIA MX330"> <img src="assets/badges/yandex-station-lite-root-b3ce87.svg" alt="Yandex Station Lite · root">
 
-<a href="https://github.com/itpartypattaya?tab=repositories"><img src="assets/stats.svg" width="100%" alt="GitHub stats of itpartypattaya: repositories, stars, releases, green CI and languages, rebuilt daily from the public GitHub API"></a>
-
 ## Video editing
 
 ### reels-montage · IT Reelsmaker
