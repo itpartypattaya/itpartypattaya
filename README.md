@@ -157,7 +157,7 @@ Who viewed your Telegram stories and when, statistics tables and opt-in auto-rep
 
 <a href="https://github.com/itpartypattaya/telegram-stories-stat/stargazers"><img src="https://img.shields.io/github/stars/itpartypattaya/telegram-stories-stat?style=for-the-badge&logo=github&label=Stars&color=F5A623&labelColor=141A4A" alt="GitHub stars"></a>
 
-## Claude Code and Codex tools
+## Claude Code, Codex and Antigravity tools
 
 Four of my repositories are one idea on two platforms: an agent should remember what you told it, and someone should check that what it remembers is still true. For Hermes it is holographic and hermes-dreaming, above; for Claude Code and Codex it is holographic-memory and agent-dreaming, right below.
 
@@ -244,17 +244,21 @@ Engineering field notes shared by Claude Code and Codex CLI: findings that outli
 
 Install: `git clone https://github.com/itpartypattaya/field-notes.git`, then `pwsh -File install.ps1` on Windows or `sh install.sh` elsewhere.
 
-### mafia-review-skill
+### truedev-agy-workflow
 
-<a href="https://github.com/itpartypattaya/mafia-review-skill"><img src="assets/mafia-review.jpg" width="100%" alt="Mafia Game Review: two transcripts and the host's sheet become a full game review"></a>
+<a href="https://github.com/itpartypattaya/truedev-agy-workflow"><img src="assets/truedev-agy-workflow.jpg" width="100%" alt="TrueDev Workflow for Antigravity: the agent stops at every gate until you approve"></a>
 
-A Codex skill that reviews a club game of Mafia from two audio transcripts and the host's score sheet: roles, night events, timeline, key moments and ratings.
+An Antigravity plugin that keeps the agent from running ahead: it splits a specification into small slices and walks each one through ten fixed steps, five of them gates that only you can open.
 
-**Why it exists.** Our city Mafia league at [mafia.itparty.club](https://mafia.itparty.club) publishes a review of every game. This skill produces the same review on an agent subscription instead of a paid API pipeline, in the exact format the site imports.
+**Why it exists.** The same drift that truedev-codex-workflow was built against happens in Antigravity too, but its plugins and hooks work differently, so this one is inspired by it and built for Antigravity separately.
 
-**What it is.** A `SKILL.md` method plus two standard-library Python scripts that score the review and validate the bundle before import.
+**What it is.** Two skills, hooks and a Python 3.9+ standard-library runner. While a gate is open, the hook refuses file edits and shell commands, and the approval itself is a question Antigravity asks you. It is a guard against drift, not a sandbox. Tested live in Antigravity CLI on Windows; macOS, Linux and the desktop app are not tested yet.
 
-<a href="https://github.com/itpartypattaya/mafia-review-skill"><img src="assets/badges/repository-9e885d.svg" alt="mafia-review-skill on GitHub"></a> <a href="https://github.com/itpartypattaya/mafia-review-skill/stargazers"><img src="https://img.shields.io/github/stars/itpartypattaya/mafia-review-skill?style=for-the-badge&logo=github&label=Stars&color=F5A623&labelColor=141A4A" alt="GitHub stars"></a>
+<a href="https://github.com/itpartypattaya/truedev-agy-workflow"><img src="assets/badges/repository-9e885d.svg" alt="truedev-agy-workflow on GitHub"></a> <a href="https://github.com/itpartypattaya/truedev-agy-workflow/releases/latest"><img src="assets/badges/latest-release-18b8cb.svg" alt="Latest release"></a> <a href="https://github.com/itpartypattaya/truedev-agy-workflow/stargazers"><img src="https://img.shields.io/github/stars/itpartypattaya/truedev-agy-workflow?style=for-the-badge&logo=github&label=Stars&color=F5A623&labelColor=141A4A" alt="GitHub stars"></a>
+
+```
+agy plugin install https://github.com/itpartypattaya/truedev-agy-workflow
+```
 
 ## Smart speaker
 
@@ -307,7 +311,7 @@ Test counts as of 9 December 2026 (hermes-social-reader: 19 December), from the 
 | yandex-station-lite-spotify | 17 for the kit builder, plus 32 for the speaker's scripts | 3.12 and busybox on Linux | [![tests](https://github.com/itpartypattaya/yandex-station-lite-spotify/actions/workflows/tests.yml/badge.svg)](https://github.com/itpartypattaya/yandex-station-lite-spotify/actions/workflows/tests.yml) |
 | field-notes | 37 | 3.9, 3.11, 3.13 on Linux; 3.12 on Windows | [![tests](https://github.com/itpartypattaya/field-notes/actions/workflows/tests.yml/badge.svg)](https://github.com/itpartypattaya/field-notes/actions/workflows/tests.yml) |
 
-The Python suites are plain `unittest` or `pytest`. ui-verify is different: its self-test is a web page with a deliberate defect and a healthy control for every check, so CI opens it in a real headless Chrome and fails unless every case passes. yandex-station-lite-spotify runs the speaker's shell scripts under busybox, with stand-ins for the commands that touch the hardware. mafia-review-skill is the one tool here without tests.
+The Python suites are plain `unittest` or `pytest`. ui-verify is different: its self-test is a web page with a deliberate defect and a healthy control for every check, so CI opens it in a real headless Chrome and fails unless every case passes. yandex-station-lite-spotify runs the speaker's shell scripts under busybox, with stand-ins for the commands that touch the hardware. truedev-agy-workflow is not in the table: it has unit tests, but no CI yet, so they are run by hand.
 
 Turning CI on found one thing on the first run. At the time, hermes-dreaming read the Hermes timezone from `config.yaml` only when PyYAML was installed. Inside the Hermes environment it always is, so on my machine the test passed. On a clean runner it failed: without PyYAML the skill fell back to UTC by design, and the test had quietly assumed the library (since 2.9.7 a small reader of its own reads the timezone). The suite now runs both ways, so each of the two paths is checked.
 
