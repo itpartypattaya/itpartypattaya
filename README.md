@@ -131,7 +131,7 @@ Lets a Hermes agent read what people say in public: X posts and threads, Reddit,
 
 Install: `hermes plugins install itpartypattaya/hermes-social-reader --enable`
 
-### hermes-dashboard
+### hermes-dashboard · what the agent does and costs
 
 <a href="https://github.com/itpartypattaya/hermes-dashboard"><img src="assets/hermes-dashboard.jpg" width="100%" alt="hermes-dashboard: what the agent does and costs, from its own telemetry"></a>
 
@@ -139,11 +139,17 @@ A static system dashboard for a Hermes installation: host status, security, mode
 
 **Why it exists.** I wanted to see what my agent actually does and costs without trusting numbers typed in by hand. The rule of the project: if a number cannot be collected automatically, it is not on the page.
 
-**What it is.** Python 3.9+, standard library only, English and Russian. The pages are `noindex` and hold no secrets and, apart from an optional memory-map tab that is off by default, only aggregates; they have no runtime; the only outside request is Google Fonts, which one setting turns off.
+**What it tells you.** The page opens with what needs attention: a gateway that is down, a full disk, a cron job that failed or whose result never reached the chat. Then what to change to spend less, whether the subscription quota will last until its reset, and whether the memory works and the agent really sees its rules. The conclusions come from plain rules, no model involved, and an unknown price is called unknown, not $0.
+
+<a href="https://github.com/itpartypattaya/hermes-dashboard#screenshots"><img src="https://raw.githubusercontent.com/itpartypattaya/hermes-dashboard/main/docs/screenshots/overview.en.webp" width="100%" alt="Overview page of hermes-dashboard with a demo agent: what needs attention, then the state of the server and of the agent"></a>
+
+The picture shows a demo agent; its names, chats and sums are invented.
+
+**What it is.** Python 3.9+, standard library only; English, Russian and Simplified Chinese. The pages are `noindex` and hold no secrets and, apart from an optional memory-map tab that is off by default, only aggregates; they have no runtime; the only outside request is Google Fonts, which one setting turns off.
 
 <a href="https://github.com/itpartypattaya/hermes-dashboard"><img src="assets/badges/repository-9e885d.svg" alt="hermes-dashboard on GitHub"></a> <a href="https://github.com/itpartypattaya/hermes-dashboard/releases/latest"><img src="assets/badges/latest-release-18b8cb.svg" alt="Latest release"></a> <a href="https://github.com/itpartypattaya/hermes-dashboard/stargazers"><img src="https://img.shields.io/github/stars/itpartypattaya/hermes-dashboard?style=for-the-badge&logo=github&label=Stars&color=F5A623&labelColor=141A4A" alt="GitHub stars"></a>
 
-Install: clone into `~/.hermes/hermes-dashboard` and run `bin/hermes-dashboard build`; the README has the config steps.
+To look before installing, `python tools/make_demo.py <folder>` in a clone builds the same pages for an invented agent. Install: clone into `~/.hermes/hermes-dashboard` and run `bin/hermes-dashboard build`; the README has the config steps.
 
 ### telegram-stories-stat
 
